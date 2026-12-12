@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0f;
+  overflow: hidden;
+  font-family: sans-serif;
+  transition: background 1s ease;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+.spotlight-active {
+  position: relative;
+  z-index: 101 !important;
+  box-shadow: 0 0 0 4px #00ffff, 0 0 20px #00ffff !important;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+/* Screen Shake Effect */
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+.shake {
+  animation: shake 0.3s;
+  animation-iteration-count: 1;
+}
+
+/* The Zen Background (Premium Deep Space) */
+.zen-mode {
+  background: radial-gradient(circle at center, #1a0b2e 0%, #0a0a0f 70%);
+  background-size: 100% 100%;
+  transition: background 0.5s ease;
+}
